@@ -1,0 +1,3 @@
+Welcome to the TeamGTextTwist wiki!
+
+Here you can play the classic Text Twist game. The player can select letters to form words to submit as guesses for points, but you have to act quick as the player is only give 60 seconds to guess as many words as possible. The player can shuffle letters to help find words to guess. As the player submits words, if the word is valid it will be displayed to help keep track of words guessed and points will be added to the score for each valid word. But be carful as an invalid word will reduce you score by 10 points. Once a game is complete the player has the chance to start a new game. A scoreboard is also available to be viewed by the player.
